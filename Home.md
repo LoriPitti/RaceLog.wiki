@@ -7,4 +7,5 @@ Thanks to this application, based on the Angular and Spring frameworks, each pla
 
 There is also the possibility to upload, visualise and download the setup  of a car, making the comparison of lap records between players even more detailed.
 
+![Screen of site page]( BreadcrumbsRaceLog/img /Screenshot 2024-04-23 115620.png)
 
