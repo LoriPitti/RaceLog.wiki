@@ -1,4 +1,4 @@
-# ## # A web application for time tracking in a racing simulator
+# A web application for time tracking in a racing simulator
 
 ## This project is for monitoring times in the GT Assetto Corsa Competizione racing car simulator.
 
