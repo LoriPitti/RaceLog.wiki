@@ -14,3 +14,11 @@ There is also the possibility to upload, visualise and download the setup  of a 
 
 
 ![Screenshot of setup page](https://github.com/LoriPitti/RaceLog/assets/158058881/de12fbdf-5995-4980-93a6-0592c39b37c6)
+
+A registered user can choose a car and a track on which he has raced, thus storing his lap time 
+
+
+![Screenshot of cars site page](https://github.com/LoriPitti/RaceLog/assets/158058881/f235f8dc-adf6-4809-9570-754ff4ed09f6)
+
+![Screenshot of traks site page](https://github.com/LoriPitti/RaceLog/assets/158058881/559aa3b5-ccb1-4e32-abde-139701885720)
+![Screenshot of records site page](https://github.com/LoriPitti/RaceLog/assets/158058881/2bc1ca0b-8ac8-4024-a559-9c24a50142e8)
